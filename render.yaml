@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: freepyquizbot
+    runtime: docker
+    plan: free
+    envVars:
+      - key: TELEGRAM_BOT_TOKEN
+        sync: false
+      - key: OWNER_ID
+        sync: false
+      - key: WEBHOOK_URL
+        sync: false
+      - key: DATABASE_PATH
+        value: data/bot.db
